@@ -6,6 +6,8 @@
 
 <img src="./assets/stack.svg?v=1" alt="Tech stack: Next.js, React, TypeScript, Python, PostgreSQL, Claude, Ollama, n8n and more." width="100%">
 
+<img src="./assets/build-log.svg?v=1" alt="Engineering: 3,040 contributions in 2026, 3 public projects, 400+ connectors, and 60 tools, AI platforms and connectors I build with." width="100%">
+
 <img src="./assets/id-dashboard.svg?v=1" alt="ID card and verified numbers." width="100%">
 
 <img src="./assets/connect.svg?v=1" alt="Let's connect." width="100%">
