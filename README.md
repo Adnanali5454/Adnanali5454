@@ -28,131 +28,39 @@
 
 </div>
 
-Self-hostable products I designed and shipped, all under the MIT License. Test counts come from each repo's README.
+Self-hostable products I designed and shipped, all under the MIT License. Test counts come from each repo's README. The images are not clickable on GitHub, so each group has its repo links underneath.
 
-### AI and automation
+<div align="center">
 
-<table>
-<tr><th align="left">Project</th><th align="left">What is inside</th><th align="left">Stack</th></tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/aios">AIOS</a></b><br><sub>A personal AI operating system on a Mac you own. Flagship.</sub></td>
-<td valign="top" width="48%">&bull; Local-first LLM router: Ollama first, cloud only as a logged fallback<br>&bull; File-based agents, a scheduler with a self-repairing watchdog, and private voice capture (Ear)<br>&bull; 19 MCP tools, reachable only over your private tailnet<br><sub>Ear records audio. Get consent from everyone recorded.</sub></td>
-<td valign="top" width="22%"><sub>TypeScript, Python, Swift, Kotlin, Ollama, MCP</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/switchyard">Switchyard</a></b><br><sub>Your MCP tools inside Telegram, Slack, Discord, WhatsApp, SMS and a web chat widget.</sub></td>
-<td valign="top" width="48%">&bull; Per-bot tool rules, and risky tools wait for the user to reply YES<br>&bull; Signature checks on every platform, 95 tests</td>
-<td valign="top" width="22%"><sub>Next.js, Postgres, MCP</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/flowforge-platform">FlowForge Platform</a></b><br><sub>Visual workflow automation on a durable engine, on your own infrastructure.</sub></td>
-<td valign="top" width="48%">&bull; Canvas editor, 15 step types, 25 connectors, AI steps and human approvals<br>&bull; Encrypted credentials, versioned workflows, 85 tests</td>
-<td valign="top" width="22%"><sub>Next.js 14, TypeScript, Drizzle, Postgres</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/sightline-gaze-focus">Sightline</a></b><br><sub>A Mac menu bar app that moves keyboard focus to the window you are looking at.</sub></td>
-<td valign="top" width="48%">&bull; Uses the camera, fully on-device, with no network code at all<br>&bull; Window and split-pane focus in editors and terminals, 239 tests</td>
-<td valign="top" width="22%"><sub>Swift 6, macOS 14+</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/vaultmail-finance">VaultMail Finance</a></b><br><sub>A private finance dashboard built from the alerts already in your Gmail.</sub></td>
-<td valign="top" width="48%">&bull; Read-only Gmail access, transactions wait for your review<br>&bull; Telegram alerts and an AI analyst that explains your own numbers, 38 tests</td>
-<td valign="top" width="22%"><sub>Next.js 15, Supabase, Postgres</sub></td>
-</tr>
-</table>
+<img src="./assets/oss-ai.svg?v=1" alt="AI and automation: AIOS, Switchyard, FlowForge Platform, Sightline, VaultMail Finance. All MIT licensed." width="100%">
 
-### Hiring and learning
+[**AIOS**](https://github.com/Adnanali5454/aios) &nbsp;|&nbsp; [**Switchyard**](https://github.com/Adnanali5454/switchyard) &nbsp;|&nbsp; [**FlowForge Platform**](https://github.com/Adnanali5454/flowforge-platform) &nbsp;|&nbsp; [**Sightline**](https://github.com/Adnanali5454/sightline-gaze-focus) &nbsp;|&nbsp; [**VaultMail Finance**](https://github.com/Adnanali5454/vaultmail-finance)
 
-<table>
-<tr><th align="left">Project</th><th align="left">What is inside</th><th align="left">Stack</th></tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/magnet-ai-ats">Magnet AI ATS</a></b><br><sub>An AI-first applicant tracking system where software ranks and people decide. Flagship.</sub></td>
-<td valign="top" width="48%">&bull; Every AI score shows its criteria, evidence, model and time; rejecting, offering and hiring always need a person<br>&bull; 322 MCP tools plus a REST API and signed webhooks<br>&bull; 153 tables, blind screening mode, 1,515 tests</td>
-<td valign="top" width="22%"><sub>TanStack Start, React 19, Postgres 16, pgvector, Python</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/cohort-lms">Cohort LMS</a></b><br><sub>Multi-tenant LMS for cohort-based programs. Flagship.</sub></td>
-<td valign="top" width="48%">&bull; Live sessions on Google Meet, Zoom or Zoho, with attendance synced<br>&bull; Mentors, assignments, assessments, certificates and an AI assistant that answers from your own knowledge base<br>&bull; 188 API routes, 49 models, 281 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Prisma 7, Auth.js, Postgres</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/admissions-crm">Admissions CRM</a></b><br><sub>From first enquiry to enrolled student, on your own server. Flagship.</sub></td>
-<td valign="top" width="48%">&bull; Pipeline with SLAs, lead scoring, routing and an automation engine with dry run<br>&bull; WhatsApp, SMS, email, 6 telephony providers and 4 payment providers<br>&bull; 65 tables, 11 roles, 330 unit tests</td>
-<td valign="top" width="22%"><sub>Next.js 15, PostgreSQL 16, Drizzle, Docker, Caddy</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/openhire">OpenHire</a></b><br><sub>A hiring marketplace with job board, ATS, career coaching and AI tools.</sub></td>
-<td valign="top" width="48%">&bull; Job seekers, recruiters, counselors and admins in one product<br>&bull; 35 MCP tools, AI runs on a local Llama model by default</td>
-<td valign="top" width="22%"><sub>Next.js 14, Express, Prisma, Postgres</sub></td>
-</tr>
-</table>
+</div>
 
-### Growth and website tools
+<div align="center">
 
-<table>
-<tr><th align="left">Project</th><th align="left">What is inside</th><th align="left">Stack</th></tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/pulse-insights">Pulse Insights</a></b><br><sub>Privacy-first analytics with session replay, heatmaps and funnels.</sub></td>
-<td valign="top" width="48%">&bull; 12 KB first-party tracker, every typed field masked in the browser<br>&bull; Lead attribution from first source to enquiry, 204 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres, rrweb</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/broadside">Broadside</a></b><br><sub>Newsletters and email campaigns on any SMTP provider.</sub></td>
-<td valign="top" width="48%">&bull; Block editor, A/B subjects, automated workflows, double opt-in<br>&bull; Signed tracking and one-click unsubscribe, 46 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/formsmith">Formsmith</a></b><br><sub>Forms, surveys and quizzes with a Typeform-style feel.</sub></td>
-<td valign="top" width="48%">&bull; 27 field types, logic, scoring, file uploads and e-signatures<br>&bull; CSV and Excel export, signed webhooks, 41 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/slotwise">Slotwise</a></b><br><sub>A booking page with Google Calendar sync.</sub></td>
-<td valign="top" width="48%">&bull; Time zones handled properly, and two people can never take the same slot<br>&bull; Confirmation emails, reminders and signed webhooks, 69 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/crawlwise">Crawlwise</a></b><br><sub>An SEO auditor that crawls a site and scores every page.</sub></td>
-<td valign="top" width="48%">&bull; 45+ checks with a plain-language fix for each<br>&bull; Scheduled audits, a score badge, and a command-line gate for CI, 47 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/whatsapp-community-hub">WhatsApp Hub</a></b><br><sub>Scheduler, safety engine and analytics for WhatsApp communities.</sub></td>
-<td valign="top" width="48%">&bull; Human-like pacing, warm-up for new numbers and an emergency stop<br>&bull; REST API, webhooks and an MCP server, 83 tests<br><sub>Uses the unofficial WhatsApp Web protocol. A number can be banned, so use a dedicated one.</sub></td>
-<td valign="top" width="22%"><sub>Hono, React 19, Postgres</sub></td>
-</tr>
-</table>
+<img src="./assets/oss-hiring.svg?v=1" alt="Hiring and learning: Magnet AI ATS, Cohort LMS, Admissions CRM, OpenHire. All MIT licensed." width="100%">
 
-### Sales and content
+[**Magnet AI ATS**](https://github.com/Adnanali5454/magnet-ai-ats) &nbsp;|&nbsp; [**Cohort LMS**](https://github.com/Adnanali5454/cohort-lms) &nbsp;|&nbsp; [**Admissions CRM**](https://github.com/Adnanali5454/admissions-crm) &nbsp;|&nbsp; [**OpenHire**](https://github.com/Adnanali5454/openhire)
 
-<table>
-<tr><th align="left">Project</th><th align="left">What is inside</th><th align="left">Stack</th></tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/outflow">Outflow</a></b><br><sub>Cold email sequences from your own mailboxes.</sub></td>
-<td valign="top" width="48%">&bull; Visual sequence builder, time-zone sending hours and mailbox warm-up<br>&bull; Replies and bounces read over IMAP, do-not-contact list always checked, 82 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/warmintro">Warmintro</a></b><br><sub>One personal intro page per prospect, tracked from the first open.</sub></td>
-<td valign="top" width="48%">&bull; Researched with Claude, and every claim is checked against your real profile<br>&bull; First-open alerts, honest view tracking, 79 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres, Claude</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/postline">Postline</a></b><br><sub>A LinkedIn content queue you host yourself.</sub></td>
-<td valign="top" width="48%">&bull; AI drafts in your voice, weekly slots and auto-publish through the official API<br>&bull; Retries, no duplicate posts, results tracking, 123 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/vendable">Vendable</a></b><br><sub>Sell digital products from your own server.</sub></td>
-<td valign="top" width="48%">&bull; Stripe Checkout with no SDK, counted downloads and license keys with an API<br>&bull; Discount codes and one-click refunds, 80 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres, Stripe</sub></td>
-</tr>
-<tr>
-<td valign="top" width="30%"><b><a href="https://github.com/Adnanali5454/gatehouse">Gatehouse</a></b><br><sub>A resource library and member portal.</sub></td>
-<td valign="top" width="48%">&bull; Public, email-gated and members-only items, with expiring private download links<br>&bull; Passwordless magic-link sign-in, leads exported as CSV, 62 tests</td>
-<td valign="top" width="22%"><sub>Next.js 16, Postgres</sub></td>
-</tr>
-</table>
+</div>
+
+<div align="center">
+
+<img src="./assets/oss-growth.svg?v=1" alt="Growth and website tools: Pulse Insights, Broadside, Formsmith, Slotwise, Crawlwise, WhatsApp Hub. All MIT licensed." width="100%">
+
+[**Pulse Insights**](https://github.com/Adnanali5454/pulse-insights) &nbsp;|&nbsp; [**Broadside**](https://github.com/Adnanali5454/broadside) &nbsp;|&nbsp; [**Formsmith**](https://github.com/Adnanali5454/formsmith) &nbsp;|&nbsp; [**Slotwise**](https://github.com/Adnanali5454/slotwise) &nbsp;|&nbsp; [**Crawlwise**](https://github.com/Adnanali5454/crawlwise) &nbsp;|&nbsp; [**WhatsApp Hub**](https://github.com/Adnanali5454/whatsapp-community-hub)
+
+</div>
+
+<div align="center">
+
+<img src="./assets/oss-sales.svg?v=1" alt="Sales and content: Outflow, Warmintro, Postline, Vendable, Gatehouse. All MIT licensed." width="100%">
+
+[**Outflow**](https://github.com/Adnanali5454/outflow) &nbsp;|&nbsp; [**Warmintro**](https://github.com/Adnanali5454/warmintro) &nbsp;|&nbsp; [**Postline**](https://github.com/Adnanali5454/postline) &nbsp;|&nbsp; [**Vendable**](https://github.com/Adnanali5454/vendable) &nbsp;|&nbsp; [**Gatehouse**](https://github.com/Adnanali5454/gatehouse)
+
+</div>
 
 ## Earlier work
 
