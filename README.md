@@ -4,7 +4,7 @@
 
 <img src="./assets/about-life.svg?v=4" alt="What I do: automation, AI agents, full-stack products and integrations." width="100%">
 
-<img src="./assets/contrib-3d.svg?v=4" alt="3D animated skyline of 3,089 GitHub contributions in the last 12 months, one bar per day. Best day 285 contributions, 146 active days, longest streak 27 days." width="100%">
+<img src="./assets/contrib-3d.svg?v=4" alt="3D animated skyline of my GitHub contributions over the last 12 months, one bar per day. Refreshed automatically every few hours." width="100%">
 
 <img src="./assets/stack.svg?v=4" alt="Tech stack: Next.js, React, TypeScript, Python, PostgreSQL, Claude, Ollama, n8n and more." width="100%">
 
