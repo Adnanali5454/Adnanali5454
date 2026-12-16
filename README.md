@@ -54,6 +54,16 @@ Production tools I built and released under the MIT License. Each one is self-ho
 | [**WhatsApp Community Hub**](https://github.com/Adnanali5454/whatsapp-community-hub) | Scheduler, safety engine and analytics for WhatsApp communities | Next.js, Postgres |
 | [**VaultMail Finance**](https://github.com/Adnanali5454/vaultmail-finance) | Private finance dashboard that turns Gmail invoices and payment alerts into reviewed transactions | Next.js, Postgres |
 
+### Sales, content and clients
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**Outflow**](https://github.com/Adnanali5454/outflow) | Cold email sequences from your own mailboxes: visual builder, time-zone sending, warm-up, reply and bounce detection | Next.js, Postgres |
+| [**Warmintro**](https://github.com/Adnanali5454/warmintro) | One personal intro page per prospect, researched, checked claim by claim and tracked from the first open | Next.js, Postgres, Claude |
+| [**Postline**](https://github.com/Adnanali5454/postline) | LinkedIn content queue: AI drafts in your voice, weekly slots and automatic publishing | Next.js, Postgres |
+| [**Vendable**](https://github.com/Adnanali5454/vendable) | Sell digital products from your own server: Stripe checkout, secure downloads, license keys and refunds | Next.js, Postgres, Stripe |
+| [**Gatehouse**](https://github.com/Adnanali5454/gatehouse) | Resource library and magic-link member portal that turns free guides into owned leads | Next.js, Postgres |
+
 ## Projects
 
 | Project | What it is | Stack |
