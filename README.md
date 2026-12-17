@@ -18,14 +18,6 @@
 
 <div align="center">
 
-<img src="./assets/oss/books-head.svg?v=6" alt="Books: four published books on hospitality and leadership. Tap a cover to open it on Amazon." width="100%" align="top">
-<a href="https://a.co/d/00qsmJsY"><img src="./assets/oss/book-1.svg?v=6" alt="Front Desk Mastery: Front desk and hospitality. Opens on Amazon." width="25%" align="top"></a><a href="https://a.co/d/0dTncokH"><img src="./assets/oss/book-2.svg?v=6" alt="Beyond The Front Desk: 100+ untold stories. Opens on Amazon." width="25%" align="top"></a><a href="https://www.amazon.com/dp/B0GXRYY6JL"><img src="./assets/oss/book-3.svg?v=6" alt="The Don'T List: 100 things great leaders never do. Opens on Amazon." width="25%" align="top"></a><a href="https://a.co/d/09FXqGJx"><img src="./assets/oss/book-4.svg?v=6" alt="Life Is Easy: People make it complicated. Opens on Amazon." width="25%" align="top"></a><img src="./assets/oss/books-foot.svg?v=6" alt="Books by Syed Ali Adnan." width="100%" align="top">
-
-
-</div>
-
-<div align="center">
-
 <img src="./assets/build-log.svg?v=6" alt="Engineering: 3,089 contributions in the last 12 months, 24 public repos, 400+ connectors, and 60 tools, AI platforms and connectors I build with." width="100%">
 
 <img src="./assets/open-source.svg?v=6" alt="20 open-source tools, MIT licensed." width="100%">
@@ -117,6 +109,14 @@
 </table>
 
 </details>
+
+<div align="center">
+
+<img src="./assets/oss/books-head.svg?v=6" alt="Books: four published books on hospitality and leadership. Tap a cover to open it on Amazon." width="100%" align="top">
+<a href="https://a.co/d/00qsmJsY"><img src="./assets/oss/book-1.svg?v=6" alt="Front Desk Mastery: Front desk and hospitality. Opens on Amazon." width="25%" align="top"></a><a href="https://a.co/d/0dTncokH"><img src="./assets/oss/book-2.svg?v=6" alt="Beyond The Front Desk: 100+ untold stories. Opens on Amazon." width="25%" align="top"></a><a href="https://www.amazon.com/dp/B0GXRYY6JL"><img src="./assets/oss/book-3.svg?v=6" alt="The Don'T List: 100 things great leaders never do. Opens on Amazon." width="25%" align="top"></a><a href="https://a.co/d/09FXqGJx"><img src="./assets/oss/book-4.svg?v=6" alt="Life Is Easy: People make it complicated. Opens on Amazon." width="25%" align="top"></a><img src="./assets/oss/books-foot.svg?v=6" alt="Books by Syed Ali Adnan." width="100%" align="top">
+
+
+</div>
 
 <div align="center">
 
