@@ -1,9 +1,14 @@
-name: Update contribution graph
+name: Relight the hotel
 
 on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/hotel/**"
+      - ".github/workflows/update-contributions.yml"
 
 permissions:
   contents: write
@@ -16,14 +21,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Rebuild the 3D contribution graph
-        run: python3 tools/contrib3d/make.py
+      - name: Relight the hotel
+        run: python3 tools/hotel/make.py
       - name: Commit if changed
         run: |
-          if [ -n "$(git status --porcelain)" ]; then
+          if [ -n "$(git status --porcelain assets)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/contrib-3d.svg assets/build-log.svg tools/contrib3d/total.txt
-            git commit -m "Update contribution graph"
+            git add assets/hotel-night.svg assets/hotel-day.svg
+            git commit -m "Relight the hotel"
             git push
           fi

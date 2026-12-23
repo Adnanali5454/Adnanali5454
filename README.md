@@ -1,127 +1,70 @@
-<div align="center">
+<a href="https://syedaliadnan.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hotel-night.svg"><img src="./assets/hotel-day.svg" width="100%" alt="A hotel with the name Syed Ali Adnan on the roof. It has one window for each day of the last year, and a window is lit for every day I shipped code. The orange window is my best day."></picture></a>
 
-<img src="./assets/hero.svg?v=6" alt="Syed Ali Adnan. Builder and automation specialist." width="100%">
-
-<img src="./assets/about-life.svg?v=6" alt="What I do: automation, AI agents, full-stack products and integrations." width="100%">
-
-<img src="./assets/stack.svg?v=6" alt="Tech stack: Next.js, React, TypeScript, Python, PostgreSQL, Claude, Ollama, n8n and more." width="100%">
-
-<img src="./assets/contrib-3d.svg?v=6" alt="3D animated skyline of my GitHub contributions over the last 12 months, one bar per day. Refreshed automatically every few hours." width="100%">
-
-</div>
-
-<div align="center">
-
-<img src="./assets/about-me.svg?v=6" alt="About me: hospitality operations, founder and author, based in Hyderabad." width="100%">
-
-</div>
-
-<div align="center">
-
-<img src="./assets/build-log.svg?v=6" alt="Engineering: 3,089 contributions in the last 12 months, 24 public repos, 400+ connectors, and 60 tools, AI platforms and connectors I build with." width="100%">
-
-<img src="./assets/open-source.svg?v=6" alt="20 open-source tools, MIT licensed." width="100%">
-
-<a href="https://github.com/Adnanali5454?tab=repositories"><img src="./assets/oss-marquee.svg?v=6" alt="Auto-scrolling showcase of my 20 open-source tools. The card in the centre expands to show what is inside. Click to see all repositories." width="100%"></a>
-
-</div>
-
-<div align="center">
-
-<b>AI and Automation</b><br><a href="https://github.com/Adnanali5454/aios" title="AIOS: A personal AI operating system on a Mac you own. Inside: Local-first LLM router: Ollama first, cloud only as a logged fallback; File-based agents, a self-repairing scheduler and private voice capture (Ear)">AIOS</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/switchyard" title="Switchyard: Your MCP tools inside Telegram, Slack, Discord, WhatsApp, SMS and web chat. Inside: Per-bot tool rules; risky tools wait for the user to reply YES; Signature checks on every platform, 95 tests">Switchyard</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/flowforge-platform" title="FlowForge Platform: Visual workflow automation on a durable engine, on your own infrastructure. Inside: Canvas editor, 15 step types, 25 connectors, AI steps and approvals; Encrypted credentials, versioned workflows, 85 tests">FlowForge Platform</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/sightline-gaze-focus" title="Sightline: A Mac menu bar app that moves keyboard focus to the window you look at. Inside: Uses the camera, fully on-device, with no network code at all; Window and split-pane focus in editors and terminals, 239 tests">Sightline</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/vaultmail-finance" title="VaultMail Finance: A private finance dashboard built from the alerts already in your Gmail. Inside: Read-only Gmail access; every transaction waits for your review; Telegram alerts and an AI analyst that explains your own numbers, 38 tests">VaultMail Finance</a>
-
-<b>Hiring and Learning</b><br><a href="https://github.com/Adnanali5454/magnet-ai-ats" title="Magnet AI ATS: An AI-first applicant tracking system where software ranks and people decide. Inside: Every AI score shows its criteria, evidence, model and time; rejecting, offering and hiring always need a person; 322 MCP tools plus a REST API and signed webhooks">Magnet AI ATS</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/cohort-lms" title="Cohort LMS: Multi-tenant LMS for cohort-based programs. Inside: Live sessions on Google Meet, Zoom or Zoho, attendance synced; Mentors, assessments, certificates and an AI assistant that answers from your own knowledge base">Cohort LMS</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/admissions-crm" title="Admissions CRM: From first enquiry to enrolled student, on your own server. Inside: Pipeline with SLAs, lead scoring, routing and an automation engine with dry run; WhatsApp, SMS, email, 6 telephony and 4 payment providers">Admissions CRM</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/openhire" title="OpenHire: A hiring marketplace with job board, ATS, career coaching and AI tools. Inside: Job seekers, recruiters, counselors and admins in one product; 35 MCP tools; AI runs on a local Llama model by default">OpenHire</a>
-
-<b>Growth and Website Tools</b><br><a href="https://github.com/Adnanali5454/pulse-insights" title="Pulse Insights: Privacy-first analytics with session replay, heatmaps and funnels. Inside: 12 KB first-party tracker; every typed field masked in the browser; Lead attribution from first source to enquiry, 204 tests">Pulse Insights</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/broadside" title="Broadside: Newsletters and email campaigns on any SMTP provider. Inside: Block editor, A/B subjects, automated workflows, double opt-in; Signed tracking and one-click unsubscribe, 46 tests">Broadside</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/formsmith" title="Formsmith: Forms, surveys and quizzes with a Typeform-style feel. Inside: 27 field types, logic, scoring, file uploads and e-signatures; CSV and Excel export, signed webhooks, 41 tests">Formsmith</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/slotwise" title="Slotwise: A booking page with Google Calendar sync. Inside: Time zones handled properly; two people can never take the same slot; Confirmation emails, reminders and signed webhooks, 69 tests">Slotwise</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/crawlwise" title="Crawlwise: An SEO auditor that crawls a site and scores every page. Inside: 45+ checks with a plain-language fix for each; Scheduled audits, a score badge and a command-line CI gate, 47 tests">Crawlwise</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/whatsapp-community-hub" title="WhatsApp Hub: Scheduler, safety engine and analytics for WhatsApp communities. Inside: Human-like pacing, warm-up for new numbers and an emergency stop; REST API, webhooks and an MCP server, 83 tests">WhatsApp Hub</a>
-
-<b>Sales and Content</b><br><a href="https://github.com/Adnanali5454/outflow" title="Outflow: Cold email sequences from your own mailboxes. Inside: Visual sequence builder, time-zone sending hours and mailbox warm-up; Replies and bounces read over IMAP, do-not-contact list always checked, 82 tests">Outflow</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/warmintro" title="Warmintro: One personal intro page per prospect, tracked from the first open. Inside: Researched with Claude; every claim is checked against your real profile; First-open alerts and honest view tracking, 79 tests">Warmintro</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/postline" title="Postline: A LinkedIn content queue you host yourself. Inside: AI drafts in your voice, weekly slots, auto-publish through the official API; Retries, no duplicate posts, results tracking, 123 tests">Postline</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/vendable" title="Vendable: Sell digital products from your own server. Inside: Stripe Checkout with no SDK, counted downloads and license keys with an API; Discount codes and one-click refunds, 80 tests">Vendable</a> &nbsp;|&nbsp; <a href="https://github.com/Adnanali5454/gatehouse" title="Gatehouse: A resource library and member portal. Inside: Public, email-gated and members-only items with expiring private download links; Passwordless magic-link sign-in; leads exported as CSV, 62 tests">Gatehouse</a>
-
-<sub>Hover a name for details, click to open the repo.</sub>
-
-</div>
-
-<details>
-<summary><b>Browse all 20 as clickable cards (swipe sideways)</b></summary>
 <br>
 
-<div align="center">
+<h3 align="center" id="intro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-night.svg"><img src="./assets/intro-day.svg" width="789" alt="I make complicated work easy."></picture></h3>
 
-<img src="./assets/oss/group01-head.svg?v=6" alt="Ai And Automation: 5 open-source tools. Swipe sideways through the cards." width="100%">
+<p align="center">I build automation, AI agents and full products. These 20 tools are free and open source.<br>Every window above is one day of my year, and today is the closest. The light is on if I shipped.</p>
 
-</div>
+<p align="center"><a href="#take-a-key"><img src="./assets/btn-key.svg" width="143" alt="Take a key"></a><a href="#try-one-now"><img src="./assets/btn-try.svg" width="157" alt="Try one now"></a><a href="https://syedaliadnan.com"><img src="./assets/btn-site.svg" width="189" alt="Visit my website"></a></p>
 
-<table>
-<tr>
-<td align="center"><a href="https://github.com/Adnanali5454/aios"><img src="./assets/oss/card-aios.svg?v=6" alt="AIOS: Personal AI operating system on a Mac you own. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/switchyard"><img src="./assets/oss/card-switchyard.svg?v=6" alt="Switchyard: Your MCP tools inside Slack, Telegram, WhatsApp and more. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/flowforge-platform"><img src="./assets/oss/card-flowforge-platform.svg?v=6" alt="FlowForge Platform: Visual workflow automation you can self-host. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/sightline-gaze-focus"><img src="./assets/oss/card-sightline-gaze-focus.svg?v=6" alt="Sightline: Mac keyboard focus follows your eyes. Fully on-device. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/vaultmail-finance"><img src="./assets/oss/card-vaultmail-finance.svg?v=6" alt="VaultMail Finance: Gmail alerts turned into a private finance ledger. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-</tr>
-</table>
+<br>
 
-<div align="center">
+<h3 align="center" id="take-a-key"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/take-a-key-night.svg"><img src="./assets/take-a-key-day.svg" width="225" alt="Take a key."></picture></h3>
 
-<img src="./assets/oss/group02-head.svg?v=6" alt="Hiring And Learning: 4 open-source tools. Swipe sideways through the cards." width="100%">
+<p align="center">Each key opens a repo. MIT licensed, and it runs on your own machine or server.</p>
 
-</div>
+<p align="center"><br><b>Floor 1: Automate the work</b></p>
 
-<table>
-<tr>
-<td align="center"><a href="https://github.com/Adnanali5454/magnet-ai-ats"><img src="./assets/oss/card-magnet-ai-ats.svg?v=6" alt="Magnet AI ATS: AI ranks candidates. People make the decisions. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/cohort-lms"><img src="./assets/oss/card-cohort-lms.svg?v=6" alt="Cohort LMS: Cohort programs with live sessions and an AI assistant. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/admissions-crm"><img src="./assets/oss/card-admissions-crm.svg?v=6" alt="Admissions CRM: From first enquiry to enrolled student. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/openhire"><img src="./assets/oss/card-openhire.svg?v=6" alt="OpenHire: Job board, ATS and career coaching in one app. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-</tr>
-</table>
+<p align="center"><a href="https://github.com/Adnanali5454/aios"><img src="./assets/keys/101-aios.svg" width="165" alt="Key 101. AIOS: Your own AI, on your own Mac."></a><a href="https://github.com/Adnanali5454/switchyard"><img src="./assets/keys/102-switchyard.svg" width="165" alt="Key 102. Switchyard: AI tools inside your chat apps."></a><a href="https://github.com/Adnanali5454/flowforge-platform"><img src="./assets/keys/103-flowforge-platform.svg" width="165" alt="Key 103. FlowForge: Drag and drop automation."></a><a href="https://github.com/Adnanali5454/sightline-gaze-focus"><img src="./assets/keys/104-sightline-gaze-focus.svg" width="165" alt="Key 104. Sightline: Your Mac focuses where you look."></a><a href="https://github.com/Adnanali5454/whatsapp-community-hub"><img src="./assets/keys/105-whatsapp-community-hub.svg" width="165" alt="Key 105. WhatsApp Hub: Schedule posts to your groups."></a></p>
 
-<div align="center">
+<p align="center"><br><b>Floor 2: Run the place</b></p>
 
-<img src="./assets/oss/group03-head.svg?v=6" alt="Growth And Website Tools: 6 open-source tools. Swipe sideways through the cards." width="100%">
+<p align="center"><a href="https://github.com/Adnanali5454/magnet-ai-ats"><img src="./assets/keys/201-magnet-ai-ats.svg" width="165" alt="Key 201. Magnet ATS: AI ranks people, you decide."></a><a href="https://github.com/Adnanali5454/admissions-crm"><img src="./assets/keys/202-admissions-crm.svg" width="165" alt="Key 202. Admissions CRM: Enquiry to enrolled student."></a><a href="https://github.com/Adnanali5454/cohort-lms"><img src="./assets/keys/203-cohort-lms.svg" width="165" alt="Key 203. Cohort LMS: Live courses, start to finish."></a><a href="https://github.com/Adnanali5454/openhire"><img src="./assets/keys/204-openhire.svg" width="165" alt="Key 204. OpenHire: Job board with hiring built in."></a><a href="https://github.com/Adnanali5454/vaultmail-finance"><img src="./assets/keys/205-vaultmail-finance.svg" width="165" alt="Key 205. VaultMail: Bank emails become a ledger."></a></p>
 
-</div>
+<p align="center"><br><b>Floor 3: Grow the website</b></p>
 
-<table>
-<tr>
-<td align="center"><a href="https://github.com/Adnanali5454/pulse-insights"><img src="./assets/oss/card-pulse-insights.svg?v=6" alt="Pulse Insights: Privacy-first analytics with session replay. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/broadside"><img src="./assets/oss/card-broadside.svg?v=6" alt="Broadside: Newsletters and campaigns on any SMTP provider. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/formsmith"><img src="./assets/oss/card-formsmith.svg?v=6" alt="Formsmith: Forms, surveys and quizzes, self-hosted. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/slotwise"><img src="./assets/oss/card-slotwise.svg?v=6" alt="Slotwise: A booking page with Google Calendar sync. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/crawlwise"><img src="./assets/oss/card-crawlwise.svg?v=6" alt="Crawlwise: An SEO auditor that scores every page. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/whatsapp-community-hub"><img src="./assets/oss/card-whatsapp-community-hub.svg?v=6" alt="WhatsApp Hub: Scheduler and safety engine for WhatsApp groups. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-</tr>
-</table>
+<p align="center"><a href="https://github.com/Adnanali5454/pulse-insights"><img src="./assets/keys/301-pulse-insights.svg" width="165" alt="Key 301. Pulse: Private website analytics."></a><a href="https://github.com/Adnanali5454/formsmith"><img src="./assets/keys/302-formsmith.svg" width="165" alt="Key 302. Formsmith: Forms, surveys and quizzes."></a><a href="https://github.com/Adnanali5454/slotwise"><img src="./assets/keys/303-slotwise.svg" width="165" alt="Key 303. Slotwise: Bookings that never clash."></a><a href="https://github.com/Adnanali5454/crawlwise"><img src="./assets/keys/304-crawlwise.svg" width="165" alt="Key 304. Crawlwise: Finds what hurts your SEO."></a><a href="https://github.com/Adnanali5454/gatehouse"><img src="./assets/keys/305-gatehouse.svg" width="165" alt="Key 305. Gatehouse: A library for your members."></a></p>
 
-<div align="center">
+<p align="center"><br><b>Floor 4: Win the customer</b></p>
 
-<img src="./assets/oss/group04-head.svg?v=6" alt="Sales And Content: 5 open-source tools. Swipe sideways through the cards." width="100%">
+<p align="center"><a href="https://github.com/Adnanali5454/broadside"><img src="./assets/keys/401-broadside.svg" width="165" alt="Key 401. Broadside: Newsletters from your own email."></a><a href="https://github.com/Adnanali5454/outflow"><img src="./assets/keys/402-outflow.svg" width="165" alt="Key 402. Outflow: Cold email from your mailbox."></a><a href="https://github.com/Adnanali5454/warmintro"><img src="./assets/keys/403-warmintro.svg" width="165" alt="Key 403. Warmintro: A personal page per prospect."></a><a href="https://github.com/Adnanali5454/postline"><img src="./assets/keys/404-postline.svg" width="165" alt="Key 404. Postline: Your own LinkedIn queue."></a><a href="https://github.com/Adnanali5454/vendable"><img src="./assets/keys/405-vendable.svg" width="165" alt="Key 405. Vendable: Sell files on your own site."></a></p>
 
-</div>
+<br><br>
 
-<table>
-<tr>
-<td align="center"><a href="https://github.com/Adnanali5454/outflow"><img src="./assets/oss/card-outflow.svg?v=6" alt="Outflow: Cold email sequences from your own mailboxes. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/warmintro"><img src="./assets/oss/card-warmintro.svg?v=6" alt="Warmintro: One personal intro page per prospect. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/postline"><img src="./assets/oss/card-postline.svg?v=6" alt="Postline: A LinkedIn content queue you host yourself. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/vendable"><img src="./assets/oss/card-vendable.svg?v=6" alt="Vendable: Sell digital products with Stripe, no SDK. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-<td align="center"><a href="https://github.com/Adnanali5454/gatehouse"><img src="./assets/oss/card-gatehouse.svg?v=6" alt="Gatehouse: A gated resource library and member portal. Opens the repository." width="260"></a><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-</tr>
-</table>
+<h3 align="center" id="try-one-now"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/try-one-now-night.svg"><img src="./assets/try-one-now-day.svg" width="262" alt="Try one now."></picture></h3>
 
-</details>
+**[Magnet ATS](https://github.com/Adnanali5454/magnet-ai-ats)** is the best room in the building. It is a full hiring system: AI ranks applicants and shows its reasons, and a person makes every decision. It comes with demo data and a built-in mock AI, so you can look around without an API key.
 
-<div align="center">
+<a href="https://github.com/Adnanali5454/magnet-ai-ats"><img src="./assets/magnet-screen.svg" width="100%" alt="The Magnet ATS hiring board. Each candidate card shows an AI score and days in stage. Sample data."></a>
 
-<img src="./assets/oss/books-head.svg?v=6" alt="Books: four published books on hospitality and leadership. Tap a cover to open it on Amazon." width="100%" align="top">
-<a href="https://a.co/d/00qsmJsY"><img src="./assets/oss/book-1.svg?v=6" alt="Front Desk Mastery: Front desk and hospitality. Opens on Amazon." width="25%" align="top"></a><a href="https://a.co/d/0dTncokH"><img src="./assets/oss/book-2.svg?v=6" alt="Beyond The Front Desk: 100+ untold stories. Opens on Amazon." width="25%" align="top"></a><a href="https://www.amazon.com/dp/B0GXRYY6JL"><img src="./assets/oss/book-3.svg?v=6" alt="The Don'T List: 100 things great leaders never do. Opens on Amazon." width="25%" align="top"></a><a href="https://a.co/d/09FXqGJx"><img src="./assets/oss/book-4.svg?v=6" alt="Life Is Easy: People make it complicated. Opens on Amazon." width="25%" align="top"></a><img src="./assets/oss/books-foot.svg?v=6" alt="Books by Syed Ali Adnan." width="100%" align="top">
+```bash
+git clone https://github.com/Adnanali5454/magnet-ai-ats.git && cd magnet-ai-ats
+npm ci
+docker compose up -d     # database
+npm run setup            # secrets, tables, roles
+npm run seed:demo        # demo people
+npm run dev              # open http://localhost:4100
+```
 
+You need Node 22 and Docker. If you get stuck, [open an issue](https://github.com/Adnanali5454/magnet-ai-ats/issues) and I will help. If a tool saves you a subscription, give it a star so the next person can find it.
 
-</div>
+<br>
 
-<div align="center">
+<h3 align="center" id="about-me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-me-night.svg"><img src="./assets/about-me-day.svg" width="211" alt="About me."></picture></h3>
 
-<img src="./assets/connect.svg?v=6" alt="Let's connect." width="100%">
+I ran the front desk of a 1,300-room hotel before I built software. A hotel never closes, so every shift hands over, and a good system remembers so people don't have to. I build for that.
 
-[**LinkedIn**](https://www.linkedin.com/in/syed-ali-adnan/) &nbsp;|&nbsp; [**Website**](https://syedaliadnan.com) &nbsp;|&nbsp; [**Amazon Author Page**](https://www.amazon.com/stores/author/B0DVKHWZ23/allbooks) &nbsp;|&nbsp; [**LandingEase**](https://landingease.com)
+I work from Hyderabad, India, mostly with TypeScript, Python, Postgres, Claude and local models. Through my company, [LandingEase](https://landingease.com), I build systems like these for other teams. I have also written four books about people at work.
 
-</div>
+<p align="center"><a href="https://a.co/d/00qsmJsY"><img src="./assets/book-1.svg" width="165" alt="Book: Front Desk Mastery. Opens on Amazon."></a><a href="https://a.co/d/0dTncokH"><img src="./assets/book-2.svg" width="165" alt="Book: Beyond the Front Desk. Opens on Amazon."></a><a href="https://www.amazon.com/dp/B0GXRYY6JL"><img src="./assets/book-3.svg" width="165" alt="Book: The Don't List. Opens on Amazon."></a><a href="https://a.co/d/09FXqGJx"><img src="./assets/book-4.svg" width="165" alt="Book: Life Is Easy, People Make It Complicated. Opens on Amazon."></a></p>
+
+<br>
+
+<h3 align="center" id="complicated-part"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/complicated-part-night.svg"><img src="./assets/complicated-part-day.svg" width="620" alt="Show me the complicated part."></picture></h3>
+
+<p align="center">Send me one real example. I'll tell you what software can take over and what should stay with a person.</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tangle-night.svg"><img src="./assets/tangle-day.svg" width="100%" alt="A tangle of lines that becomes five straight ones."></picture>
+
+<p align="center"><a href="https://syedaliadnan.com/book"><img src="./assets/btn-call.svg" width="144" alt="Book a call"></a><a href="https://www.linkedin.com/in/syed-ali-adnan/"><img src="./assets/btn-linkedin.svg" width="221" alt="Connect on LinkedIn"></a></p>
