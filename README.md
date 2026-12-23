@@ -2,7 +2,7 @@
 
 <br>
 
-<h3 align="center" id="intro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-night.svg"><img src="./assets/intro-day.svg" width="789" alt="I make complicated work easy."></picture></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-night.svg"><img src="./assets/intro-day.svg" width="789" alt="I make complicated work easy."></picture></h3>
 
 <p align="center">I build automation, AI agents and full products. These 20 tools are free and open source.<br>Every window above is one day of my year, and today is the closest. The light is on if I shipped.</p>
 
@@ -10,7 +10,9 @@
 
 <br>
 
-<h3 align="center" id="take-a-key"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/take-a-key-night.svg"><img src="./assets/take-a-key-day.svg" width="225" alt="Take a key."></picture></h3>
+<p><a name="take-a-key"></a></p>
+
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/take-a-key-night.svg"><img src="./assets/take-a-key-day.svg" width="225" alt="Take a key."></picture></h3>
 
 <p align="center">Each key opens a repo. MIT licensed, and it runs on your own machine or server.</p>
 
@@ -32,7 +34,9 @@
 
 <br><br>
 
-<h3 align="center" id="try-one-now"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/try-one-now-night.svg"><img src="./assets/try-one-now-day.svg" width="262" alt="Try one now."></picture></h3>
+<p><a name="try-one-now"></a></p>
+
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/try-one-now-night.svg"><img src="./assets/try-one-now-day.svg" width="262" alt="Try one now."></picture></h3>
 
 **[Magnet ATS](https://github.com/Adnanali5454/magnet-ai-ats)** is the best room in the building. It is a full hiring system: AI ranks applicants and shows its reasons, and a person makes every decision. It comes with demo data and a built-in mock AI, so you can look around without an API key.
 
@@ -51,7 +55,7 @@ You need Node 22 and Docker. If you get stuck, [open an issue](https://github.co
 
 <br>
 
-<h3 align="center" id="about-me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-me-night.svg"><img src="./assets/about-me-day.svg" width="211" alt="About me."></picture></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-me-night.svg"><img src="./assets/about-me-day.svg" width="211" alt="About me."></picture></h3>
 
 I ran the front desk of a 1,300-room hotel before I built software. A hotel never closes, so every shift hands over, and a good system remembers so people don't have to. I build for that.
 
@@ -61,7 +65,7 @@ I work from Hyderabad, India, mostly with TypeScript, Python, Postgres, Claude a
 
 <br>
 
-<h3 align="center" id="complicated-part"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/complicated-part-night.svg"><img src="./assets/complicated-part-day.svg" width="620" alt="Show me the complicated part."></picture></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/complicated-part-night.svg"><img src="./assets/complicated-part-day.svg" width="620" alt="Show me the complicated part."></picture></h3>
 
 <p align="center">Send me one real example. I'll tell you what software can take over and what should stay with a person.</p>
 
