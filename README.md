@@ -6,7 +6,7 @@
 
 <p align="center">I build automation, AI agents and full products. These 20 tools are free and open source.<br>Every window above is one day of my year, and today is the closest. The light is on if I shipped.</p>
 
-<p align="center"><a href="#floor-1-automate-the-work"><img src="./assets/btn-key.svg" width="143" alt="Take a key"></a><a href="#the-best-room-in-the-building"><img src="./assets/btn-try.svg" width="157" alt="Try one now"></a><a href="https://syedaliadnan.com"><img src="./assets/btn-site.svg" width="189" alt="Visit my website"></a></p>
+<p align="center"><a href="#user-content-floor-1-automate-the-work"><img src="./assets/btn-key.svg" width="143" alt="Take a key"></a><a href="#user-content-the-best-room-in-the-building"><img src="./assets/btn-try.svg" width="157" alt="Try one now"></a><a href="https://syedaliadnan.com"><img src="./assets/btn-site.svg" width="189" alt="Visit my website"></a></p>
 
 <br>
 
